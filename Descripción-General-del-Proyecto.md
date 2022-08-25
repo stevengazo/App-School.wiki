@@ -2,7 +2,7 @@
 
 Este es un proyecto desarollado para fines didacticos. Si deseas usarlo o realizar modificaciones sientete libre de realizar un Fork del proyecto.
 
-### Autores del Proyecto
+#Autores del Proyecto
 * Nelsi Aguilar
 * Susan Rojas
 * Genesis Perez
@@ -25,13 +25,13 @@ Adicionalmente, se trabajos la administración de los siguientes elementos dentr
 
 Este proyecto presenta la implementación de varias tecnologias, para cual se detallarán más adelante.
 
-### Objectivo del proyecto
+## Objectivo del proyecto
 
 Construir un sistema web funcional, basado en un modelo MVC, en conjunto con tecnologias open source para la creación de un sistema administrativo para  gestión de una escuela o colegio.
 
 ***
 
-### Técnologias usadas y lenguajes de Programación
+## Técnologias usadas y lenguajes de Programación
 En el proyecto se realizó bajo un patrón de diseño MVC para la gestión basica del acceso al controlador y el login. Para la gestión interna de los usuarios y demás modulos, se utilizo un API  (web service) el cual administra el CRUD Básico del proyecto.
  
 * **API (Web Service)** este se construyó utilizando como base PHP como lenguaje de programación.
@@ -44,13 +44,13 @@ En el proyecto se realizó bajo un patrón de diseño MVC para la gestión basic
 
 * **Entorno desarrollo y pruebas** el stack usado para el proyecto corresponde a XAMPP.
 
-### Nota de implementación
+### Nota de implementación (versión de desarrollo)
 *El proyecto existente usa liberiass como Jquery, Bootstrap 5, un motor MySQl y Smarty.* Adicionalmente el proyecto solamente posee una versión de desarrollo( la versión de producción no ha sido implementada). La mayoria de estos elementos se llaman por referencia o se encuentra instalados de forma local en el proyecto. Para lograr una instancia del mismo deberá seguir los siguientes pasos:
 1. Instalar Xampp para el uso de Apache y MySQL o bien tenerlo previamente instalado en el entorno de ejecución.
 2. Construcción del modelo de la base de datos e inserción de la información de la base de datos en el archivo conexion.php
 3. Descarga e inserción de las liberias de Smarty en la carpeta /libs , el cual podra encontrar en este [enlace a la web del proyecto](https://www.smarty.net/)
 
-## Imagenes del Proyecto
+# Imagenes del Proyecto
 A continuación se ilustra el estado del proyecto
 
 ![Screenshot (8)](https://user-images.githubusercontent.com/43178863/186553982-77c3914f-bedb-49b6-bea7-d13ca9bad3b6.png)
